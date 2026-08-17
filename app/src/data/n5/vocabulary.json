@@ -1,0 +1,252 @@
+[
+  {
+    "id": "n5-voc-0001",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "食べる",
+    "reading": "たべる",
+    "meaning_th": "กิน",
+    "example": { "jp": "朝ごはんを食べます。", "th": "กินข้าวเช้า" },
+    "tags": ["verb", "ru-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0002",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "飲む",
+    "reading": "のむ",
+    "meaning_th": "ดื่ม",
+    "example": { "jp": "水を飲みます。", "th": "ดื่มน้ำ" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0003",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "行く",
+    "reading": "いく",
+    "meaning_th": "ไป",
+    "example": { "jp": "学校に行きます。", "th": "ไปโรงเรียน" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0004",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "見る",
+    "reading": "みる",
+    "meaning_th": "ดู",
+    "example": { "jp": "映画を見ます。", "th": "ดูหนัง" },
+    "tags": ["verb", "ru-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0005",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "学校",
+    "reading": "がっこう",
+    "meaning_th": "โรงเรียน",
+    "example": { "jp": "学校は九時からです。", "th": "โรงเรียนเริ่มเก้าโมง" },
+    "tags": ["noun", "place"]
+  },
+  {
+    "id": "n5-voc-0006",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "先生",
+    "reading": "せんせい",
+    "meaning_th": "ครู/อาจารย์",
+    "example": { "jp": "田中さんは先生です。", "th": "คุณทานากะเป็นครู" },
+    "tags": ["noun", "people"]
+  },
+  {
+    "id": "n5-voc-0007",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "友達",
+    "reading": "ともだち",
+    "meaning_th": "เพื่อน",
+    "example": { "jp": "友達と遊びます。", "th": "เล่นกับเพื่อน" },
+    "tags": ["noun", "people"]
+  },
+  {
+    "id": "n5-voc-0008",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "水",
+    "reading": "みず",
+    "meaning_th": "น้ำ",
+    "example": { "jp": "水がほしいです。", "th": "อยากได้น้ำ" },
+    "tags": ["noun", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0009",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "本",
+    "reading": "ほん",
+    "meaning_th": "หนังสือ",
+    "example": { "jp": "本を読みます。", "th": "อ่านหนังสือ" },
+    "tags": ["noun", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0010",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "大きい",
+    "reading": "おおきい",
+    "meaning_th": "ใหญ่",
+    "example": { "jp": "大きい家です。", "th": "บ้านหลังใหญ่" },
+    "tags": ["i-adjective"]
+  },
+  {
+    "id": "n5-voc-0011",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "小さい",
+    "reading": "ちいさい",
+    "meaning_th": "เล็ก",
+    "example": { "jp": "小さい犬です。", "th": "หมาตัวเล็ก" },
+    "tags": ["i-adjective"]
+  },
+  {
+    "id": "n5-voc-0012",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "新しい",
+    "reading": "あたらしい",
+    "meaning_th": "ใหม่",
+    "example": { "jp": "新しい車です。", "th": "รถคันใหม่" },
+    "tags": ["i-adjective"]
+  },
+  {
+    "id": "n5-voc-0013",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "元気",
+    "reading": "げんき",
+    "meaning_th": "สบายดี/มีพลัง",
+    "example": { "jp": "元気ですか。", "th": "สบายดีไหม" },
+    "tags": ["na-adjective"]
+  },
+  {
+    "id": "n5-voc-0014",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "好き",
+    "reading": "すき",
+    "meaning_th": "ชอบ",
+    "example": { "jp": "寿司が好きです。", "th": "ชอบซูชิ" },
+    "tags": ["na-adjective"]
+  },
+  {
+    "id": "n5-voc-0015",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "今日",
+    "reading": "きょう",
+    "meaning_th": "วันนี้",
+    "example": { "jp": "今日は暑いです。", "th": "วันนี้ร้อน" },
+    "tags": ["noun", "time"]
+  },
+  {
+    "id": "n5-voc-0016",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "明日",
+    "reading": "あした",
+    "meaning_th": "พรุ่งนี้",
+    "example": { "jp": "明日は休みです。", "th": "พรุ่งนี้หยุด" },
+    "tags": ["noun", "time"]
+  },
+  {
+    "id": "n5-voc-0017",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "食べ物",
+    "reading": "たべもの",
+    "meaning_th": "อาหาร",
+    "example": { "jp": "タイの食べ物が好きです。", "th": "ชอบอาหารไทย" },
+    "tags": ["noun", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0018",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "電車",
+    "reading": "でんしゃ",
+    "meaning_th": "รถไฟ",
+    "example": { "jp": "電車で行きます。", "th": "ไปด้วยรถไฟ" },
+    "tags": ["noun", "transport"]
+  },
+  {
+    "id": "n5-voc-0019",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "買う",
+    "reading": "かう",
+    "meaning_th": "ซื้อ",
+    "example": { "jp": "パンを買います。", "th": "ซื้อขนมปัง" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0020",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "話す",
+    "reading": "はなす",
+    "meaning_th": "พูด",
+    "example": { "jp": "日本語を話します。", "th": "พูดภาษาญี่ปุ่น" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0021",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "読む",
+    "reading": "よむ",
+    "meaning_th": "อ่าน",
+    "example": { "jp": "新聞を読みます。", "th": "อ่านหนังสือพิมพ์" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0022",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "書く",
+    "reading": "かく",
+    "meaning_th": "เขียน",
+    "example": { "jp": "手紙を書きます。", "th": "เขียนจดหมาย" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0023",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "聞く",
+    "reading": "きく",
+    "meaning_th": "ฟัง/ถาม",
+    "example": { "jp": "音楽を聞きます。", "th": "ฟังเพลง" },
+    "tags": ["verb", "u-verb", "daily-life"]
+  },
+  {
+    "id": "n5-voc-0024",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "家",
+    "reading": "いえ",
+    "meaning_th": "บ้าน",
+    "example": { "jp": "家に帰ります。", "th": "กลับบ้าน" },
+    "tags": ["noun", "place"]
+  },
+  {
+    "id": "n5-voc-0025",
+    "level": "N5",
+    "type": "vocabulary",
+    "term": "会社",
+    "reading": "かいしゃ",
+    "meaning_th": "บริษัท",
+    "example": { "jp": "会社で働きます。", "th": "ทำงานที่บริษัท" },
+    "tags": ["noun", "place"]
+  }
+]
